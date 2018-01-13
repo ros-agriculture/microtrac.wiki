@@ -1,0 +1,8 @@
+Hardware
+[Raspberry Pi 3](https://www.raspberrypi.org/)
+[Keyestudio 5V DC\AC 4-Channel Relay Shield](http://a.co/itfLUNt) Module Expansion Board for Raspberry Pi 3 
+[SparkFun 9DoF Razor IMU MO](https://www.sparkfun.com/products/14001)
+Waterproof SiRFIV USB GPS Receiver
+Radio - Ethernet
+[Vehicle Estop and Remote Estop](https://learn.sparkfun.com/tutorials/how-to-build-a-remote-kill-switch)
+hydraulic solenoid 
