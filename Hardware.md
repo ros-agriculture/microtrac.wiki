@@ -10,4 +10,4 @@ Hardware
 
 * [Vehicle Estop and Remote Estop](https://learn.sparkfun.com/tutorials/how-to-build-a-remote-kill-switch)
 
-* hydraulic solenoid 
+* [hydraulic solenoid ](http://www.surpluscenter.com/Hydraulics/Hydraulic-Valves/Solenoid-Valves/12-Volt-DC-10-GPM-OC-DA-Solenoid-Valve-9-6136.axd)
